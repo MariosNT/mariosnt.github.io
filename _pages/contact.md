@@ -3,6 +3,6 @@ permalink: /contact/
 title: "Contact"
 author_profile: true
 ---
-Contact information is below:
+Feel free to contact me at:
 
-* E-mail: marios.kalomenopoulos [@] unlv.edu or marios.kalomenopoulos [@] gmail.com
+- **E-mail**: marios.kalomenopoulos [@] gmail.com

@@ -24,15 +24,15 @@ author:
   avatar           : "marios_photo.jpg"
   name             : "Marios Kalomenopoulos"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher on Astrophysics and Cosmology, with emphasis on multimessenger applications 🌌"
+  bio              : "Researcher in Astrophysics and Cosmology, with an emphasis on multimessenger applications 🌌"
   location         : "Las Vegas, NV"
   employer         : "University Nevada, Las Vegas"
   uri              : # URL
-  email            : "marios.kalomenopoulos@unlv.edu" 
+  email            : "marios.kalomenopoulos@gmail.com" 
 
   # Academic websites
   arxiv            : "https://arxiv.org/search/?query=Kalomenopoulos%2C+Marios&searchtype=all&abstracts=show&order=-announced_date_first&size=50"
-  googlescholar    : # "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=KnYoB_QAAAAJ&hl=en"
   impactstory      : # URL
   orcid            : "https://orcid.org/my-orcid?orcid=0000-0001-6677-949X"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

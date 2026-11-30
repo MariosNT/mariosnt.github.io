@@ -1,9 +1,18 @@
 ---
 permalink: /
-title: "Welcome to Marios' Website!"
+title: "Welcome!"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
+
+
+
+
+
+
+
+
+*Site last updated in November 2026.*
